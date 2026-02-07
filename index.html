@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Rose Day</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="gift-overlay">
+        <div class="gift-box" onclick="openGift()">
+            🎁
+            <p>Tap to Open</p>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <div id="rose-shower-container"></div>
+
+        <header>
+            <h1>Happy Rose Day</h1>
+            <p>A little something special for you ❤️</p>
+        </header>
+
+        <main>
+            <section class="photo-grid">
+                <!-- 4 Specific User Photos -->
+                <!-- Set 1 -->
+                <div class="photo-item"><img src="assets/images/7DBDF5F1-C0FE-4195-B6EB-695244827FC8.png"
+                        alt="Our Memory 1"></div>
+                <div class="photo-item"><img src="assets/images/61F4F665-B980-448D-8C6C-08468648CEAC.png"
+                        alt="Our Memory 2"></div>
+                <div class="photo-item"><img src="assets/images/1FD9D336-0D73-4B28-97F5-E3E84C945E57.png"
+                        alt="Our Memory 3"></div>
+                <div class="photo-item"><img src="assets/images/2FBBD0C7-5A98-4C24-83D9-6DE21066A23A.png"
+                        alt="Our Memory 4"></div>
+            </section>
+
+            <section class="interaction-area">
+                <h2>Pick a Rose for a Surprise</h2>
+                <div class="roses-container">
+                    <div class="rose-option" onclick="return revealMessage(1, event)">
+                        <img src="https://img.icons8.com/color/96/rose.png" alt="Rose 1">
+                    </div>
+                    <div class="rose-option" onclick="return revealMessage(2, event)">
+                        <img src="https://img.icons8.com/color/96/rose.png" alt="Rose 2">
+                    </div>
+                    <div class="rose-option" onclick="return revealMessage(3, event)">
+                        <img src="https://img.icons8.com/color/96/rose.png" alt="Rose 3">
+                    </div>
+                </div>
+
+                <div id="message-display" class="hidden">
+                    <span class="close-btn" onclick="closeMessage(event)">&times;</span>
+                    <p id="romantic-message"></p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
